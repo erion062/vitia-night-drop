@@ -1,4 +1,5 @@
 import { lazy, Suspense } from 'react';
+import './styles/customer-polish.css';
 import { BrowserRouter, Navigate, Route, Routes } from 'react-router-dom';
 import { Spinner } from './components/ui';
 import Account from './customer/Account';
