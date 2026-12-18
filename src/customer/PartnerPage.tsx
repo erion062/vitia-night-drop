@@ -1,6 +1,7 @@
 import { useMemo } from 'react';
 import { Link, useParams, useSearchParams } from 'react-router-dom';
 import { Empty, ProductImage, QtyControl, Spinner } from '../components/ui';
+import { Icon } from '../components/Icon';
 import { euro, euroShort } from '../lib/format';
 import { useCart } from '../state/cart';
 import { useConfig } from '../state/config';
@@ -48,6 +49,7 @@ export function VenueCard({
         <b>{partner.name}</b>
         <span>{partner.tagline || kind}</span>
         <span className="venue-meta">Dorëzimi nga {euroShort(deliveryFee)} · Pagesa në dorëzim</span>
+        <span className="venue-action">Shiko menynë <Icon name="right" size={16} /></span>
       </div>
     </Link>
   );

@@ -99,12 +99,18 @@ export default function Home() {
         </div>
       </div>
 
-      <Link to="/shop" className="btn btn-primary btn-xl">
-        POROSIT TANI <Icon name="right" />
-      </Link>
+      {partners.length > 0 ? (
+        <a href="#venues" className="btn btn-primary btn-xl">
+          SHIKO MENYTË <Icon name="right" />
+        </a>
+      ) : (
+        <Link to="/shop" className="btn btn-primary btn-xl">
+          POROSIT TANI <Icon name="right" />
+        </Link>
+      )}
 
       {partners.length > 0 && (
-        <section>
+        <section id="venues">
           <h2 className="section-title">Restorantet dhe dyqanet</h2>
           <div className="venue-list">
             {partners.map((p) => (
