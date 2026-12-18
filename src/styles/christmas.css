@@ -1,0 +1,39 @@
+@import './hat-knobs.css';
+
+/* Seasonal overlay. Hat knobs live in hat-knobs.css (open that file to tweak). */
+
+.xmas-logo-mark {
+  position: relative;
+  display: inline-flex;
+  line-height: 0;
+  overflow: visible;
+}
+
+.xmas-hat-logo {
+  position: absolute !important;
+  left: var(--hat-left) !important;
+  bottom: var(--hat-bottom) !important;
+  width: var(--hat-size) !important;
+  height: auto !important;
+  margin: 0;
+  padding: 0;
+  border: 0;
+  transform: rotate(var(--hat-angle)) !important;
+  transform-origin: 40% 90%;
+  pointer-events: none;
+  user-select: none;
+  z-index: 2;
+  display: block;
+}
+
+.xmas-hat-logo svg {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+.logo,
+.topbar-logo,
+.topbar {
+  overflow: visible;
+}
